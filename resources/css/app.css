@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+table th, table td {
+    white-space: nowrap;
+}
+
+.table-wrapper {
+    min-width: 1400px;
+}
+
+@media(max-width:768px){
+    .filter-row {
+        flex-direction: column !important;
+    }
+    .action-buttons {
+        flex-direction: column !important;
+        width: 100%;
+    }
+    .action-buttons a {
+        width: 100%;
+        margin-bottom: 6px;
+    }
+}
+
